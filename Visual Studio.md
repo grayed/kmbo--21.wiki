@@ -1,5 +1,21 @@
 ## Первоначальная настройка
 
+### Подключение к GitHub
+
+Если в Visual Studio не подключена учётная запись GitHub, это нужно сделать.
+Иначе отправка изменений из локального репозитория может не работать.
+Для подключения необходимо открыть Visual Studio и открыть окно управления учётными записями:
+
+![Visual Studio user profiles button](images/vs/user-profiles-button.png)
+
+![Visual Studio account settings](images/vs/account-settings.png)
+
+В этом окне нужно добавить свою учётную запись на GitHub:
+
+![Visual Studio add GitHub account](images/vs/add-github-account.png)
+
+### Подготовка локального репозитория
+
 Запустите Visual Studio 2019 или 2022 (в более ранних версиях нет встроенной
 поддержки [Git](https://git-scm.com/)).
 В стартовом окне нажмите кнопку «Clone repository» («Клонировать репозиторий»):
