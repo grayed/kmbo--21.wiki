@@ -23,8 +23,8 @@
 код самостоятельно, затем отдельно загружать результаты на GitHub через браузер.
 
 * [Работа без среды разработки в текстовой консоли Unix](Unix%20shell)
-* [Работа без среды разработки в Ubuntu Linux](Ubuntu)
-* [Работа без среды разработки в Windows](Windows)
-* [Работа в Qt Creator](Qt%20Creator)
+* [Работа без среды разработки в Ubuntu Linux](Ubuntu) TODO
+* [Работа без среды разработки в Windows](Windows) TODO
+* [Работа в Qt Creator](Qt%20Creator) TODO
 * [Работа в Visual Studio](Visual%20Studio)
-* [Работа в Visual Studio Code](Visual%20Studio%20Code)
+* [Работа в Visual Studio Code](Visual%20Studio%20Code) TODO
