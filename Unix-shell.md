@@ -41,7 +41,7 @@ mkdir debug
 ```
 Сконфигурируйте проект с помощью [CMake](CMake):
 ```sh
-cmake -DCMAKE_BUILD_TYPE=Debug . debug
+(cd debug && cmake -DCMAKE_BUILD_TYPE=Debug ..)
 ```
 CMake проанализирует текущее окружение и подготовит в каталоге `debug` файл `Makefile`,
 содержащий для программы `make` указания, как собирать программы в репозитории, см. ниже.
