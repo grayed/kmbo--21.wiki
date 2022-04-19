@@ -30,7 +30,7 @@ git remote add sensei https://github.com/grayed/kmbo--21
 git config user.name "Sasha Green"
 git config user.email "sasha.g@mail.ru"
 ```
-Укажите политику для объединения коммитов `rebase`:
+Укажите политику для объединения коммитов [rebase](https://git-scm.com/docs/git-rebase):
 ```sh
 git config pull.rebase true
 ```
